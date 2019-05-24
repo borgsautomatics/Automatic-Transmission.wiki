@@ -1,0 +1,20 @@
+<p align="justify">Motor vehicles are a wonderful invention, while they keep running. But when you have diagnosed that either the engine or transmission needs to be replaced, it's not a trivial matter and can be massively expensive if the only option is to buy new equipment.</p>
+<p align="justify">Getting a transmission rebuild is popular because it cost lower or save money. When the transmission of a car is rebuilt, the worn out elements are replaced, without the need to replace the whole transmission and it is cost effective.</p>
+<p align="justify">Manual transmission cars are said to be vehicles for those who really passionate about driving, because it allows them to control directly the speed at which the car runs, without it shifting automatically from one gear to another, like with automatic transmission. This means driving will become a bit more complicated, but it is precisely what certain drivers are looking for.</p>
+<p align="justify">However, there are other advantages of manual transmission besides a special driving experience, such as fuel economy. Furthermore, <strong><a title="rebuild manual transmission" href="http://www.borgsautomatics.com.au/transmissions/" target="_blank" rel="noopener">rebuild manual transmission</a></strong> requires much less effort because they are constructed much simpler.</p>
+<p align="justify">Sometimes you may have trouble getting your car into gear. Or if you have a manual transmission vehicle you may find the transmission slips on its own or shifts to neutral. Perhaps the engine of your car starts running, but the vehicle won't run. Well, it's official - you are having transmission problems! But no need to worry, you don't have to buy a new car. You can get a reliable Reconditioned Transmission services in Coburg.</p>
+<p align="justify">The Borg&rsquo;s Automatics &amp; Power Steering Pty Ltd consists with a team of specialists that are able to deal with all types of Transmission, vehicle suspension, <strong><a title="rebuilt automatic transmission" href="http://www.borgsautomatics.com.au/transmissions/" target="_blank" rel="noopener">rebuilt automatic transmission</a></strong>, Car Gearbox Repair, and Differential issues. And provide you the best or correct advice and effective services to fulfill together with your expectations.</p>
+<p align="justify"><strong>Why Borg&rsquo;s Automatics &amp;Power Steering Pty Ltd services?</strong></p>
+<ul>
+<li>Highly Skilled Technicians</li>
+<li>Provide Prompt and Reliable Service</li>
+<li>Solid Backing</li>
+<li>The experienced team whom you can trust</li>
+<li>Modern Equipment</li>
+<li>Professional service</li>
+</ul>
+<p align="justify">Rebuilding and repairing is the main area of their expertise, whatever that is manual or automatic transmissions for any kinds of models of vehicles. To provide friendly but full professional service is their main theme. They have gained an outstanding reputation in this area for their professional services at low cost.</p>
+<p align="justify">From the above discussion, we can conclude that if you have a car then it is really important for your car to maintain transmission system of that car usefully.</p>
+<p align="justify">If you are looking for an <strong><a title="automatic transmission mechanic" href="http://www.borgsautomatics.com.au/mechanical-repairs/" target="_blank" rel="noopener">automatic transmission mechanic</a></strong>, you should get in touch with Borg&rsquo;s Automatics &amp; Power Steering Transmission Experts. They have the experienced team whom you can trust who provide Prompt and Reliable Service.</p>
+<p align="justify">To know more about Borg&rsquo;s Automatics &amp; Power Steering Pty Ltd and the team or more please, call us at 03 9350 4500 or visit our website here; <a href="http://www.borgsautomatics.com.au/" target="_blank" rel="noopener">http://www.borgsautomatics.com.au/</a></p>
+``
